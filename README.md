@@ -1,7 +1,9 @@
 # jobspipe-go
 
+JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
+
 The official Go SDK for the [JobsPipe API](https://jobspipe.dev): search live,
-normalized job postings from 30+ ATS feeds and job boards, and detect the
+normalized job postings from 60+ ATS feeds and job boards, and detect the
 technology stack behind any company domain.
 
 - **Docs:** https://docs.jobspipe.dev
