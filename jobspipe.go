@@ -1,5 +1,5 @@
 // Package jobspipe is the official Go SDK for the JobsPipe API
-// (https://jobspipe.dev): search live job postings from 30+ ATS feeds and
+// (https://jobspipe.dev): search live job postings from 60+ ATS feeds and
 // job boards, and detect the technology stack behind any company domain.
 package jobspipe
 
